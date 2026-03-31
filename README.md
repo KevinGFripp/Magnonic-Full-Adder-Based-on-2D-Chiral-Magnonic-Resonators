@@ -3,6 +3,10 @@
 <img width="1026" height="620" alt="Figure" src="https://github.com/user-attachments/assets/9d475871-98fe-4164-ba80-92cc91931690" />
 
 
+## Abstract
+"We use micromagnetic simulations to demonstrate how machine learning can be applied to arrays of chiral magnonic resonators to build a magnonic full adder. The chiral magnonic resonators have form of nano-sized permalloy disks that nonlinearly scatter spin waves propagating in a YIG waveguide. The spin waves are injected from multiple outputs, and the dynamic stray magnetic field of the scattered spin waves is sampled in multiple locations to form several physical output signals. These signals are weighted and combined, either linearly or nonlinearly, to satisfy the logic output of a full adder. The process is known as training and forms the device's output layer. The full adder's performance is evaluated in terms of robustness to input and output noise for a given number of physical output signals and the form of the output layer. When the output layer is linear, as few as three physical signals per logical output are sufficient. When a multilayer perceptron neural network forms the output layer, the number of required output signals is reduced to one, and a nearly perfect classification accuracy is achieved when appropriate preprocessing and augmentation strategies are used."
+
+
 
 ## Overview
 
