@@ -1,5 +1,9 @@
 # Linear Output Layer Optimisation for Magnonic Full Adder
 
+<img width="1026" height="620" alt="Figure" src="https://github.com/user-attachments/assets/9d475871-98fe-4164-ba80-92cc91931690" />
+
+
+
 ## Overview
 
 This repository contains the code and reduced-size data to compute the optimal configuration of N points per output, corresponding to the results of Fig. 2.
