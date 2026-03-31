@@ -1,6 +1,10 @@
 # Linear Output Layer Optimisation for Magnonic Full Adder
 
+## Geometry
 <img width="1026" height="620" alt="Figure" src="https://github.com/user-attachments/assets/9d475871-98fe-4164-ba80-92cc91931690" />
+
+## Output
+<img width="1062" height="367" alt="FIgure2" src="https://github.com/user-attachments/assets/ce10202a-6a54-430f-ae23-26635b6ab82d" />
 
 
 ## Abstract
